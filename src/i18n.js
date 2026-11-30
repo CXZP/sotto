@@ -1,7 +1,7 @@
 // UI strings. Short and plain. Keys identical in every language; Japanese and Chinese
 // live in their own files, and any key missing there falls back to English.
-import { JA } from "./i18n-ja.js?v=mwt81n20";
-import { ZH } from "./i18n-zh.js?v=mwt81n20";
+import { JA } from "./i18n-ja.js?v=mx39u6ax";
+import { ZH } from "./i18n-zh.js?v=mx39u6ax";
 
 export const STRINGS = {
   th: {
